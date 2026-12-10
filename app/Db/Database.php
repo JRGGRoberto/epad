@@ -10,7 +10,7 @@ use PDO;
 
 class Database
 {
-    public const NAME = 'unespar_sistema_t';
+    public const NAME = 'unespar_sistema';
     private $host;
     private $name;
     private $user;

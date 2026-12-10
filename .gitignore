@@ -1,8 +1,12 @@
 teste.php
 upload/uploads/*
-# Ignore os arquivos de sistema do Mac
 .DS_store
 vendor/*
 .env
 qryADM/
 _*
+=======
+.env
+.DS_store
+/bck
+

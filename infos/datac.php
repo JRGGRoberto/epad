@@ -82,7 +82,7 @@ $item = new Relatorios('id3', 'Matriz(es) do curso', $tbl_matriz);
 $itens[] = $item;
 
 $tbl_disc = '';
-include __DIR__.'/includes/disp.php'; 
+include __DIR__.'/includes/disp.php';
 $item = new Relatorios('id4', 'Matriz(es)/Disciplinas do curso', $tbl_disc);
 $itens[] = $item;
 
